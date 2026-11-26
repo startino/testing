@@ -27,9 +27,15 @@ AUTH.*.md
 *.STATION_AUTO_MANAGED_DO_NOT_EDIT.md
 .mcp.json
 .agents/
+!/.agents/
+/.agents/*
+!/.agents/skills/
 .codex/agents/
 .codex/.agents-projection.lock
 .claude/
+!/.claude/
+/.claude/*
+!/.claude/skills/
 .codex/config.toml
 .station/
 # === STATION MANAGED END ===
