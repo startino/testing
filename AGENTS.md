@@ -161,9 +161,13 @@ Fix or remove all other legacy behavior in the current session.
 When working with packages, version labels do NOT decide adoption; implementation shape does. Always prerelease when it contains the next architecture or interface, you're permissed to prefer stable when the prerelease changes no implementation shape.
 <!-- /station-section:gh7vqepsfmry6a33p6rt6wv3kd8d7nnc -->
 
-<!-- station-section:gh7zavms874sbks5qpxjy6mwfd8e2tsd@488d4320c5bb1f98 -->
+<!-- station-section:gh7zavms874sbks5qpxjy6mwfd8e2tsd@b1ea71c970c19223 -->
 <!-- section-name: Own target-branch reconciliation (scope: platform) -->
-The agent parking an Item owns reconciliation of its target branch until Station accepts the park. This includes authority to update the target branch’s existing checkout outside the Activated Worktree.
+Station owns local landing when an Item parks in a lane that requires landed work.
+Commit and reconcile your work in the Activated Worktree, then call question.
+Station updates the Landing Branch and its existing Worktree together when a safe fast-forward is possible.
+If Station refuses landing, preserve the reported changes and resolve the cause within your task authority.
+Do not move the Main Worktree branch reference by hand to satisfy parking.
 <!-- /station-section:gh7zavms874sbks5qpxjy6mwfd8e2tsd -->
 
 <!-- station-section:gh7rq8yqqwpdzcsb0abgxcymm98gkaj4@e80941859db84ae5 -->
