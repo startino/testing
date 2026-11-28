@@ -72,24 +72,12 @@ Start conditions include `PUBLIC_CONVEX_URL`, `BETTER_AUTH_URL`, `BETTER_AUTH_SE
 Store all other settings in app.
 <!-- /station-section:gh7ny4zasd1ezt8cvrhfjkmrfx89aryy -->
 
-<!-- station-section:gh7wyqcvn9je455tkyw2mkg9t98c24sv@3fe4828e37460435 -->
-<!-- section-name: Ban code comments (scope: platform) -->
-Do not use comments in code.
-
-The ban includes line comments, block comments, documentation comments, docstrings, TODO notes, directives, notices, and commented-out code.
-
-Delete each comment when you find it. Do not wait for a comment-removal task.
-
-Do not move comment text to another comment or document.
-
-Use names, types, interfaces, validation, errors, and module boundaries to show intent.
-
-The codebase is the context. Make the codebase legible. Make the architecture communicate intent.
-
-The work is complete only when the code contains no comments.
+<!-- station-section:gh7wyqcvn9je455tkyw2mkg9t98c24sv@fd2c6de3f6e16b44 -->
+<!-- section-name: Permit only decision references in code comments (scope: platform) -->
+Use code comments only to cite an ADR or Grill exchange that records the decision behind the code. Remove other comments when you find them.
 <!-- /station-section:gh7wyqcvn9je455tkyw2mkg9t98c24sv -->
 
-<!-- station-section:gh7ra7r3vg7a28e87v357njvqh8c2gty@2dfb4167d56b5b2c -->
+<!-- station-section:gh7ra7r3vg7a28e87v357njvqh8c2gty@4b20f0a859d23b12 -->
 <!-- section-name: Ban code tests without operator request (scope: platform) -->
 Write a test only at the operator request.
 
@@ -107,7 +95,7 @@ The approval record must name these five items:
 4. The scenario.
 5. The expected result.
 
-A test without a complete approval record is not approved. For any test that fails or needs to be edit it you MUST first check docs/tests for the test along with cited Grill. If there is no docs/tests entry + Grill citation you are authorized and mandated to remove it immediately similar to how comments must be removed on-sight.
+A test without a complete approval record is not approved. For any test that fails or needs to be edit it you MUST first check docs/tests for the test along with cited Grill. If there is no docs/tests entry + Grill citation you are authorized and mandated to remove it immediately similar to how unapproved comments must be removed on-sight.
 <!-- /station-section:gh7ra7r3vg7a28e87v357njvqh8c2gty -->
 
 <!-- station-section:gh7vqepsfmry6a33p6rt6wv3kd8d7nnc@0bf9c4e89e436145 -->
